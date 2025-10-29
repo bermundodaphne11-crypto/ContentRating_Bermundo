@@ -1,0 +1,53 @@
+:root {
+  --page-bg: #f0f6ff;
+  --max-width: 1100px;
+  --accent: #1f7fe6;
+  --muted: #4a637e;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+.app-container {
+  min-height: 100vh;
+  width: 100%;
+  background: var(--page-bg);
+  padding: 40px 48px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.app-header {
+  text-align: center;
+  margin-bottom: 28px;
+  max-width: var(--max-width);
+  width: 100%;
+}
+
+.app-title {
+  font-size: 2.2rem;
+  color: #0f172a;
+  margin: 0 0 6px 0;
+}
+
+.app-subtitle {
+  color: var(--muted);
+  margin: 0;
+  font-size: 1rem;
+}
+
+.app-main {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  padding-top: 8px;
+}
+
+.content-wrapper {
+  width: 100%;
+  max-width: var(--max-width);
+  padding: 0 8px;
+}
